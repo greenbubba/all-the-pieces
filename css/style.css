@@ -1,0 +1,59 @@
+body{
+font-family: Arial;
+  background-color: white;
+    color:black;
+margin:0px;
+}
+
+h1 { color: black; }
+main{ padding:20px; max-width: 700px; margin: auto }
+
+
+.logo{
+    padding-left: 15px;
+}
+nav ul{ display:flex; flex-wrap:wrap;
+list-style-type: none;
+  gap: 15px; padding-left:15px }
+
+a {color:blue;}
+
+img{ width:300px; max-width:100%; }
+figure{margin:0px;}
+
+
+.cards {
+display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap:15px;
+}
+.card{ border: 1px solid gray; padding:10px; }
+
+.library{ font-weight:bold }
+.library ul{font-weight: normal}
+.checks{ list-style-type:square; }
+
+table { border-collapse:collapse; width:100% }
+th,td{
+  border:1px solid gray;
+padding: 8px;
+}
+th { background-color: lightgray }
+
+
+form{ display:flex; flex-direction:column; max-width:350px; gap:8px }
+
+.spinner{
+width:60px; height:60px;
+    font-size:45px;
+  text-align:center;
+border: 1px solid black;
+    animation: spin 4s linear infinite;
+margin: 20px;
+}
+@keyframes spin {
+  from { transform: rotate(0deg) }
+  to { transform: rotate(360deg) }
+}
+#pause:checked ~ .spinner { animation-play-state: paused }
+@media (prefers-reduced-motion: reduce){ .spinner{animation:none} }
